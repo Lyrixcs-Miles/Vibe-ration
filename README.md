@@ -72,3 +72,8 @@ The deals timer is blank by default. Set a complete ISO 8601 timestamp with a ti
 6. Review on a real phone and in the theme editor. Publish only when instructed after review.
 
 Repository: https://github.com/Lyrixcs-Miles/Vibe-ration — branch `build-on-dawn`. Theme directories are at repository root for Shopify's GitHub integration. `tools/`, `docs/` and `design-reference/` are supporting material, not storefront theme directories. GitHub integration can synchronise editor changes back to the branch: pull and inspect changes before local editing/pushing. Do not connect this branch to a published theme during development.
+
+## Website credit
+
+The footer names who made the website: "Lyrixcs Miles" (GitHub), "AZHYRE" (azhyre.co.za) and "Want a website like this?"
+(portfolio.azhyre.co.za). It is one file, `snippets/site-credit.liquid`, shown by the footer sections. Turn it off in the theme editor: Footer > **Show website credit**. Added 29 December 2026.
